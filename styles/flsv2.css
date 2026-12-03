@@ -266,38 +266,6 @@ textarea {
     margin-left: auto;
 }
 
-.tableaucouleur {
-    background-color: white;
-    border-collapse: separate;
-    border-spacing: 2px;
-    padding: 5px;
-}
-
-.tableaucouleur td {
-    width: 30px;
-    height: 30px;
-    text-align: center;
-    font-size: 1px;
-    padding: 0;
-    border-radius: 15px;
-    /*border:1px solid #fff;*/
-}
-
-.tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;
-}
-
-
-.tableaucouleur td a:hover {
-    text-decoration: none;
-}
-
-.tableaucouleur td a {
-    width: 30px;
-    height: 30px;
-    display: block;
-    border-radius: 15px;
-}
-
 
 
 
