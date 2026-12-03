@@ -639,6 +639,7 @@ acronym {
         text-align: center;
         vertical-align: top;
         border-radius: 15px;
+        /*border:1px solid #fff;*/
     }
     .tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;}
     .tableaucouleur td a {
