@@ -250,8 +250,6 @@ ul ul {
     border: 0;
 }
 
-
-
 #menu_pr hr {
     width: 100%;
 }
@@ -400,11 +398,114 @@ ul ul {
     text-indent: 1em;
 }
 
-
-
 /* Responsive adjustments for title classes */
 @media screen and (max-width: 768px) {
    
+}
+
+.flsvy-font {
+    font-family: "Lucida Calligraphy", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+.button {
+    background-color:#f2ffc7;
+    border-radius:8px;
+    border:2px double #e3e3e3;
+    color:white;
+    padding:3px 5px;
+    text-align:center;
+    text-decoration:none;
+    display:inline-block;
+    font-size:1.25rem;
+    margin:4px 2px;
+    cursor:pointer;
+    }
+
+ .button1 {
+    background-color:#f2ffc7;
+    border-radius:8px;
+    border:2px double #e3e3e3;
+    color:white;
+    padding:3px 5px;
+    text-align:center;
+    text-decoration:none;
+    display:inline-block;
+    font-size:1.25rem;
+    margin:4px 2px;
+    cursor:pointer;
+    }
+
+ .button2 {
+    background-color:#e4f0f7;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.125rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button3 {
+    background-color:#ffefe6;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button4 {
+    background-color:#f2ffc7;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding:  3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 2.5rem;
+    margin: none;
+    cursor: pointer;
+}
+
+.button5 {
+    background-color:#ffc7ca;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 6px 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.25rem;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button6 {
+    background-color:#ffece0;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;     
+    margin: 4px 2px;
+    cursor: pointer;
 }
 
 /*titres*/
@@ -428,36 +529,6 @@ ul ul {
 #article p {
     margin: 0 0 1em 0;
     line-height: 1.4;
-}
-
-button,
-input,
-select,
-textarea {
-    margin: 0;
-    font-size: 100%;
-    vertical-align: middle;
-}
-
-button,
-input {
-    line-height: normal;
-}
-
-button::-moz-focus-inner,
-input::-moz-focus-inner {
-    padding: 0;
-    border: 0;
-}
-
-button,
-html input[type="button"],
-input[type="reset"],
-input[type="submit"] {
-    cursor: pointer;
-    -webkit-appearance: button; 
-    -moz-appearance: button;
-    appearance: button; 
 }
 
 
@@ -612,49 +683,28 @@ acronym {
     width: 65px;
 }
 
-/* Responsive styles for .tableaucouleur on small screens */
-@media screen and (max-width: 768px) {
-    .tableaucouleur {
-        display: block;
-        width: 100%;
-        border-spacing: 0;
-    }
-    
-    .tableaucouleur tbody {
-        display: block;
-    }
-    
-    .tableaucouleur tr {
-        display: block;
-        width: 100%;
-    }
-    
-    .tableaucouleur td {
-        display: inline-block;
-        max-width: 30px;
-        width: 30px;
-        height: 30px;
-        margin: 2px;
-        padding: 0;
-        text-align: center;
-        vertical-align: top;
-        border-radius: 15px;
-        /*border:1px solid #fff;*/
-    }
-    .tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;}
-    .tableaucouleur td a {
-        display: block;
-        width: 100%;
-        height: 100%;
-        border-radius: 15px;
-        min-width: 30px;
-        min-height: 30px;
-    }
+.tableaucouleur td {
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    font-size: 1px;
+    padding: 0;
+    border-radius: 15px;
+    /*border:1px solid #fff;*/
 }
 
-.genre {
-    text-transform: uppercase;
-    font-style: italic;
+.tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;
+}
+
+.tableaucouleur td a:hover {
+    text-decoration: none;
+}
+
+.tableaucouleur td a {
+    width: 30px;
+    height: 30px;
+    display: block;
+    border-radius: 15px;
 }
 
 .tableauclgraines {
@@ -963,54 +1013,6 @@ li {
     #article h5 {
         font-size: clamp(1.1em, 4vw, 1.2em);
     }
-}
-
-h4 {
-    padding:  .5em;
- }
-
-/* Styles from flsv1.css */
-.button {
-    background-color:#f2ffc7;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1.25rem;
-    margin: 4px 2px;
-    cursor: pointer;
-}
-
-.button4 {
-    background-color:#f2ffc7;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding:  3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 2.5rem;
-    margin: none;
-    cursor: pointer;
-}
-
-.button5 {
-    background-color:#ffc7ca;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 6px 8px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1.25rem;
-    margin: 4px 2px;
-    cursor: pointer;
-}
 
 .alerttx {
     background-color: #f2ffc7;
@@ -1048,7 +1050,6 @@ img {
 
 
 /* Body uses rem, which scales with the root html font-size */
-/* Override body font-size from flsv2.css with flsv1.css */
 body {
     font-size: 1.15rem;
 }
@@ -1073,6 +1074,7 @@ body {
         font-size: 1.8em;
         margin-bottom: 0;
         padding-top: 8px;
+        padding: .5em;
         color: #dc5709;
     }
 
@@ -1098,3 +1100,223 @@ body {
         padding-right: 4px;
         vertical-align: text-bottom;
         border: hidden;
+
+    .clearfix:before {
+    display: table;
+    line-height: 0;
+    content: "";
+    }
+
+    .clearfix:after {
+    clear: both;
+    }
+
+.hide-text {
+    font: 0/0 a;
+    color: transparent;
+    text-shadow: none;
+    background-color: transparent;
+    border: 0;
+}
+
+.input-block-level {
+    display: block;
+    width: 100%;
+    min-height: 30px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+nav,
+section {
+    display: block;
+}
+
+audio,
+canvas,
+video {
+    display: inline-block;
+
+}
+
+audio:not([controls]) {
+    display: none;
+}
+
+html {
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+html {
+      scroll-behavior: smooth;
+    }
+
+
+a:focus {
+    outline: thin dotted #333;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+
+a:hover,
+a:active {
+    outline: 0;
+}
+
+sub,
+sup {
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+}
+
+sup {
+    top: -0.5em;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+img {
+    width: auto\9;
+    height: auto;
+    max-width: 100%;
+    vertical-align: middle;
+    border: 0;
+    -ms-interpolation-mode: bicubic;
+}
+
+
+
+textarea {
+    overflow: auto;
+    vertical-align: top;
+}
+
+.menu-item {
+  margin-left:1rem;
+    margin-bottom: .5em;
+    margin-top: .8em;
+    font-weight: bolder;
+}
+.menu-item-text {
+  margin-left:1rem;
+    margin-bottom: .5em;
+    margin-top: .8em;
+
+}
+
+.scrollToTopBtn {
+    bottom: 50px;
+    right: 50px;
+    display: block;
+    padding: 8px 4px;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: transform 0.5s, opacity 0.3s;
+    border: none;
+    background-color: #8cad1f;
+    color: white;
+    font-weight: bolder;
+}
+
+.showScrollBtn {
+    transform: translateY(0);
+    opacity: 1;
+    cursor: pointer;
+}
+
+.nav-top {
+    padding: 5px;
+    text-align: left;
+    background-color: #8cad1f;
+}
+
+.nav-top a:link,
+.nav-top a:hover,
+.nav-top a:visited {
+    color: white;
+}
+
+.nav-top-btn {
+    display: flex;
+    align-items: center;
+}
+
+.nav-top-body {
+    max-width: 780px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.d-block {
+    display: block
+}
+
+.mx-auto {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.tableaucouleur {
+    background-color: white;
+    border-collapse: separate;
+    padding: 5px;
+    display: block;
+    width: 100%;
+    border-spacing: 0;
+}
+
+.tableaucouleur tr {
+   display: block;
+   width: 100%;
+}
+    
+.tableaucouleur td {
+    display: inline-block;
+    max-width: 30px;
+    width: 30px;
+    height: 30px;
+    margin: 2px;
+    padding: 0;
+    text-align: center;
+    vertical-align: top;
+    border-radius: 15px;
+    /*border:1px solid #fff;*/
+}
+
+.tableaucouleur td a img {
+    width: 30px; height: 30px; border-radius: 15px;
+}
+
+.tableaucouleur td a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    min-width: 30px;
+    min-height: 30px;
+}
+
+.tableaucouleur tbody {
+    display: block;
+}
+    
