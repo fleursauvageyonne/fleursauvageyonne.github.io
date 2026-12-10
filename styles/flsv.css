@@ -81,7 +81,7 @@
 body {
     margin: 0 auto;
     font: 1.0rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;
-    font-size: clamp(1rem, 1.2rem, 1.3rem);
+    font-size: clamp(1.2em, 1.4vw, 1.7em);
     position: relative;
 }
 
@@ -984,10 +984,6 @@ li {
 @media screen and (max-width: 768px) {
     html {
         font-size: 16px;
-    }
-    
-    body {
-        font-size: 1rem;
     }
     
     #bandeau h2 {
