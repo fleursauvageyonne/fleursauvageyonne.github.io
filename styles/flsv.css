@@ -151,7 +151,7 @@ a img {
 #bandeau {
     border: 0;
     padding: 6px 6px 6px 15px;
-    margin: 0 -1rem 1rem -1rem;
+    margin: 0 0 1px 0;
     height: 118px;
     border-bottom: solid 1px #dddddd;
 }
