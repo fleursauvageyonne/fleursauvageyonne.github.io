@@ -79,8 +79,6 @@
 
 /* CSS Document */
 
-
-
 #site {
     width: 100%;
     max-width: 780px;
@@ -89,6 +87,61 @@
     box-sizing: border-box;
     background-color: #ffffff;
 }
+
+.hide-text {
+    font: 0/0 a;
+    color: transparent;
+    text-shadow: none;
+    background-color: transparent;
+    border: 0;
+}
+
+.input-block-level {
+    display: block;
+    width: 100%;
+    min-height: 30px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+nav,
+section {
+    display: block;
+}
+
+audio,
+canvas,
+video {
+    display: inline-block;
+
+}
+
+audio:not([controls]) {
+    display: none;
+}
+
+
+body {
+    margin: 0 auto;
+    font: 1.0rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;
+    font-size: clamp(1rem, 1.2rem, 1.3rem);
+    position: relative;
+
+font-size: clamp(1.2em, 4vw, 1.7em);
+
+
+    body {
+        font-size: 1rem;
+    }
 
 body {
     margin : 0px 30px 20px 30px;
