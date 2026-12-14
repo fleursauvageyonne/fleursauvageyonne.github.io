@@ -1,4 +1,132 @@
+/*reset*/
 
+.clearfix:before,
+.clearfix:after {
+    display: table;
+    line-height: 0;
+    content: "";
+}
+
+.clearfix:after {
+    clear: both;
+}
+
+.hide-text {
+    font: 0/0 a;
+    color: transparent;
+    text-shadow: none;
+    background-color: transparent;
+    border: 0;
+}
+
+.input-block-level {
+    display: block;
+    width: 100%;
+    min-height: 30px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+nav,
+section {
+    display: block;
+}
+
+audio,
+canvas,
+video {
+    display: inline-block;
+
+}
+
+audio:not([controls]) {
+    display: none;
+}
+
+html {
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+}
+
+a:focus {
+    outline: thin dotted #333;
+    outline: 5px auto -webkit-focus-ring-color;
+    outline-offset: -2px;
+}
+
+a:hover,
+a:active {
+    outline: 0;
+}
+
+sub,
+sup {
+    position: relative;
+    font-size: 75%;
+    line-height: 0;
+    vertical-align: baseline;
+}
+
+sup {
+    top: -0.5em;
+}
+
+sub {
+    bottom: -0.25em;
+}
+
+img {
+    width: auto\9;
+    height: auto;
+    max-width: 100%;
+    vertical-align: middle;
+    border: 0;
+    -ms-interpolation-mode: bicubic;
+}
+
+#map_canvas img,
+.google-maps img {
+    max-width: none;
+}
+label,
+select,
+button,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+input[type="radio"],
+input[type="checkbox"] {
+    cursor: pointer;
+}
+
+input[type="search"] {
+    -webkit-box-sizing: content-box;
+    -moz-box-sizing: content-box;
+    box-sizing: content-box;
+    -webkit-appearance: textfield;
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+}
+
+textarea {
+    overflow: auto;
+    vertical-align: top;
+}
 
 @media print {
     * {
@@ -47,7 +175,7 @@
     }
 
     @page {
-        margin: 0.5cm 0 0 0.5cm;
+        margin: 0.5cm;
     }
 
     p,
@@ -61,23 +189,13 @@
     h3 {
         page-break-after: avoid;
     }
-
-/*reset*/
-
-.clearfix:before,
-.clearfix:after {
-    display: table;
-    line-height: 0;
-    content: "";
-}
-
-.clearfix:after {
-    clear: both;
 }
 
 /*fin reset*/
 
 /* CSS Document */
+
+
 
 #site {
     width: 100%;
@@ -88,80 +206,14 @@
     background-color: #ffffff;
 }
 
-.hide-text {
-    font: 0/0 a;
-    color: transparent;
-    text-shadow: none;
-    background-color: transparent;
-    border: 0;
-}
-
-.input-block-level {
-    display: block;
-    width: 100%;
-    min-height: 30px;
-    -webkit-box-sizing: border-box;
-    -moz-box-sizing: border-box;
-    box-sizing: border-box;
-}
-
 body {
     margin: 0 auto;
     font: 1.0rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;
     font-size: clamp(1rem, 1.2rem, 1.3rem);
     position: relative;
-
-font-size: clamp(1.2em, 4vw, 1.7em);
-
-
-    body {
-        font-size: 1rem;
-    }
-
-
-article,
-aside,
-details,
-figcaption,
-figure,
-footer,
-header,
-hgroup,
-nav,
-section {
-    display: block;
-}
-
-audio,
-canvas,
-video {
-    display: inline-block;
-
-}
-
-audio:not([controls]) {
-    display: none;
 }
 
 
-body {
-    margin: 0 auto;
-    font: 1.0rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;
-    font-size: clamp(1rem, 1.2rem, 1.3rem);
-    position: relative;
-
-font-size: clamp(1.2em, 4vw, 1.7em);
-
-
-    body {
-        font-size: 1rem;
-    }
-
-body {
-    margin : 0px 30px 20px 30px;
-    font: 1.3rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;    
-    position: relative;
-}
 
 #pagebasflr {
     text-align: center;
@@ -210,7 +262,7 @@ a img {
 
 #bandeauflsv {
     width: 100%;
-    margin: auto;
+    margin: 0 auto;
     background-color: #ffffff;
     text-align: right;
 }
@@ -220,7 +272,7 @@ a img {
 }
 #bandeau_sflngr {
     width: 100%px;
-    margin: auto;
+    margin: 0 auto;
     background-color: #ffffff;
     text-align: center;
 
@@ -228,8 +280,8 @@ a img {
 
 #bandeau {
     border: 0;
-    padding: 6px 6px 6px 6px;
-    margin: 0;
+    padding: 6px 6px 6px 15px;
+    margin: 0 -1rem 1rem -1rem;
     height: 118px;
     border-bottom: solid 1px #dddddd;
 }
@@ -237,7 +289,7 @@ a img {
 #bandeau h2 {
     margin: 0 15px 0 0;
     clear: left;
-
+    font-size: 1.7em;
     height: 100%;
     background-size: contain !important;
 }
@@ -249,7 +301,7 @@ a img {
 #bandeaufleur {
     border: 0;
     padding: 16px 10px 16px 10px;
-    margin: 4px 0 4px 0;
+    margin: 0 0 4px 0;
     height: auto;
     text-align: center;
     line-height: 180%;
@@ -272,7 +324,6 @@ a img {
     font-size: 1.6em;
 }
 
-
 #sitecpc {
     width: 100%;
     margin: 0 auto;
@@ -288,25 +339,6 @@ a img {
     font-size: 0.8em;
     font-weight: lighter;
     line-height: 105%;
-}
-
-ul ul {
-    list-style-type: circle;
-    margin-block-start: 0px;
-    margin-block-end: 0px;
-    margin-top: 0.8em;
-}
-
-.circle {
-    vertical-align: middle;
-    margin-top: 30px;
-    margin-bottom: 30px;
-    width: 220px;
-    background: #ccca3d;
-    height: 220px;
-    text-align: center;
-    line-height: max(20px, 20px);
-    border-radius: 220px;
 }
 
 
@@ -328,6 +360,8 @@ ul ul {
 #menu_pr a img {
     border: 0;
 }
+
+
 
 #menu_pr hr {
     width: 100%;
@@ -405,7 +439,7 @@ ul ul {
 }
 
 #article h1 {
-    margin: 1.1em 1;
+    margin: 1.1em 0;
     clear: both;
     padding: 0;
     font-size: 1.8em;
@@ -477,114 +511,11 @@ ul ul {
     text-indent: 1em;
 }
 
+
+
 /* Responsive adjustments for title classes */
 @media screen and (max-width: 768px) {
    
-}
-
-.flsvy-font {
-    font-family: "Lucida Calligraphy", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-size: 1.2em;
-    font-weight: 600;
-}
-
-.button {
-    background-color:#f2ffc7;
-    border-radius:8px;
-    border:2px double #e3e3e3;
-    color:white;
-    padding:3px 5px;
-    text-align:center;
-    text-decoration:none;
-    display:inline-block;
-    font-size:1.25rem;
-    margin:4px 2px;
-    cursor:pointer;
-    }
-
- .button1 {
-    background-color:#f2ffc7;
-    border-radius:8px;
-    border:2px double #e3e3e3;
-    color:white;
-    padding:3px 5px;
-    text-align:center;
-    text-decoration:none;
-    display:inline-block;
-    font-size:1.25rem;
-    margin:4px 2px;
-    cursor:pointer;
-    }
-
- .button2 {
-    background-color:#e4f0f7;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1.125rem;     
-    margin: 4px 2px;
-    cursor: pointer;
-}
-
-.button3 {
-    background-color:#ffefe6;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1rem;     
-    margin: 4px 2px;
-    cursor: pointer;
-}
-
-.button4 {
-    background-color:#f2ffc7;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding:  3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 2.5rem;
-    margin: none;
-    cursor: pointer;
-}
-
-.button5 {
-    background-color:#ffc7ca;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 6px 8px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1.25rem;
-    margin: 4px 2px;
-    cursor: pointer;
-}
-
-.button6 {
-    background-color:#ffece0;
-    border-radius: 8px;
-    border: 2px double #e3e3e3;
-    color: white;
-    padding: 3px 5px;
-    text-align: center;
-    text-decoration: none;
-    display: inline-block;
-    font-size: 1rem;     
-    margin: 4px 2px;
-    cursor: pointer;
 }
 
 /*titres*/
@@ -610,6 +541,36 @@ ul ul {
     line-height: 1.4;
 }
 
+button,
+input,
+select,
+textarea {
+    margin: 0;
+    font-size: 100%;
+    vertical-align: middle;
+}
+
+button,
+input {
+    line-height: normal;
+}
+
+button::-moz-focus-inner,
+input::-moz-focus-inner {
+    padding: 0;
+    border: 0;
+}
+
+button,
+html input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+    cursor: pointer;
+    -webkit-appearance: button; 
+    -moz-appearance: button;
+    appearance: button; 
+}
+
 
 /*#article img {margin:16px 0 4px 0;}*/
 #article img[href*="rvb1.gif"] {
@@ -629,8 +590,7 @@ ul ul {
 }
 
 .abc {
-    font-size: 16px;
-    text-align-last: left;
+    font-size: 16px;  text-align-last: left;
 }
 
 .legende {
@@ -686,7 +646,6 @@ text-align: justify;*/
     font-weight: lighter;
     font-size: 0.8em;
     padding: 15px;
-}
 
 .alert ul {
     margin: 1em 0 0 17px;
@@ -762,6 +721,13 @@ acronym {
     width: 65px;
 }
 
+.tableaucouleur {
+    background-color: white;
+    border-collapse: separate;
+    border-spacing: 2px;
+    padding: 5px;
+}
+
 .tableaucouleur td {
     width: 30px;
     height: 30px;
@@ -775,6 +741,7 @@ acronym {
 .tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;
 }
 
+
 .tableaucouleur td a:hover {
     text-decoration: none;
 }
@@ -784,6 +751,50 @@ acronym {
     height: 30px;
     display: block;
     border-radius: 15px;
+}
+
+/* Responsive styles for .tableaucouleur on small screens */
+@media screen and (max-width: 768px) {
+    .tableaucouleur {
+        display: block;
+        width: 100%;
+        border-spacing: 0;
+    }
+    
+    .tableaucouleur tbody {
+        display: block;
+    }
+    
+    .tableaucouleur tr {
+        display: block;
+        width: 100%;
+    }
+    
+    .tableaucouleur td {
+        display: inline-block;
+        max-width: 30px;
+        width: 30px;
+        height: 30px;
+        margin: 2px;
+        padding: 0;
+        text-align: center;
+        vertical-align: top;
+        border-radius: 15px;
+    }
+    .tableaucouleur td a img { width: 30px; height: 30px; border-radius: 15px;}
+    .tableaucouleur td a {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        min-width: 30px;
+        min-height: 30px;
+    }
+}
+
+.genre {
+    text-transform: uppercase;
+    font-style: italic;
 }
 
 .tableauclgraines {
@@ -1003,6 +1014,37 @@ li {
     margin-bottom: 0.3em;
 }
 
+ul ul {
+    list-style-type: circle;
+    margin-block-start: 0px;
+    margin-block-end: 0px;
+    margin-top: 0.8em;
+}
+
+.scrollToTopBtn {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    display: block;
+    padding: 8px 4px;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    transform: translateY(100px);
+    opacity: 0;
+    transition: transform 0.5s, opacity 0.3s;
+    border: none;
+    background-color: #8cad1f;
+    color: white;
+    font-weight: bolder;
+}
+
+.showScrollBtn {
+    transform: translateY(0);
+    opacity: 1;
+    cursor: pointer;
+}
+
 #menuHtml {
     position: absolute;
     width: 290px;
@@ -1044,7 +1086,6 @@ li {
     margin-top: .8em;
     font-weight: bolder;
 }
-
 .menu-item-text {
   margin-left:1rem;
     margin-bottom: .5em;
@@ -1052,17 +1093,53 @@ li {
 
 }
 
-.menu-item-text_2 {
-  margin-left:1rem;
-    margin-bottom: .5em;
-    margin-top: .8em;
-    text-align: right;
+
+.nav-top {
+    padding: 5px;
+    text-align: left;
+    background-color: #8cad1f;
+}
+
+.nav-top a:link,
+.nav-top a:hover,
+.nav-top a:visited {
+    color: white;
+}
+
+.nav-top-btn {
+    display: flex;
+    align-items: center;
+}
+
+.nav-top-body {
+    max-width: 780px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.d-block {
+    display: block
+}
+
+.mx-auto {
+    margin-right: auto;
+    margin-left: auto;
 }
 
 /* Ensure minimum readable font sizes on small screens */
-@media screen and (max-width: 768px)
+@media screen and (max-width: 768px) {
     html {
         font-size: 16px;
+    }
+    
+    body {
+        font-size: 1rem;
+    }
+    
+    #bandeau h2 {
+        font-size: clamp(1.2em, 4vw, 1.7em);
     }
     
     #article h1 {
@@ -1084,6 +1161,113 @@ li {
     #article h5 {
         font-size: clamp(1.1em, 4vw, 1.2em);
     }
+}
+
+h4 {padding:  .5em }
+
+.flsvy-font {
+    font-family: "Lucida Calligraphy", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+/* Styles from flsv1.css */
+.button {
+    background-color:#f2ffc7;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.25rem;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button2 {
+    background-color:#e4f0f7;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.125rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button3 {
+    background-color:#ffefe6;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
+.button4 {
+    background-color:#f2ffc7;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding:  3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 2.5rem;
+    margin: none;
+    cursor: pointer;
+}
+.button5 {
+    background-color:#ffc7ca;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 6px 8px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1.25rem;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button6 {
+    background-color:#ffece0;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.button7 {
+    background-color:#fcf0a4;
+    border-radius: 8px;
+    border: 2px double #e3e3e3;
+    color: white;
+    padding: 3px 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 1rem;     
+    margin: 4px 2px;
+    cursor: pointer;
+}
 
 .alerttx {
     background-color: #f2ffc7;
@@ -1092,6 +1276,18 @@ li {
     /*line-height: 120%;
    font-weight: normal;*/
 }
+
+.circle {
+    vertical-align: middle;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    width: 220px;
+    background: #ccca3d;
+    height: 220px;
+    text-align: center;
+    line-height: max(20px, 20px);
+    border-radius: 220px;
+} 
 
 .image-ronde {
     width : 460px; height : 460px;
@@ -1121,7 +1317,11 @@ img {
 
 
 /* Body uses rem, which scales with the root html font-size */
+/* Override body font-size from flsv2.css with flsv1.css */
 body {
+    font-size: 1.15rem;
+}
+
     #article h2 {
         color: #9c4246;
     }
@@ -1167,216 +1367,3 @@ body {
         padding-right: 4px;
         vertical-align: text-bottom;
         border: hidden;
-
-    .clearfix:before {
-    display: table;
-    line-height: 0;
-    content: "";
-    }
-
-    .clearfix:after {
-    clear: both;
-    }
-
-.hide-text {
-    font: 0/0 a;
-    color: transparent;
-    text-shadow: none;
-    background-color: transparent;
-    border: 0;
-}
-
-
-
-article,
-aside,
-details,
-figcaption,
-figure,
-footer,
-header,
-hgroup,
-nav,
-section {
-    display: block;
-}
-
-audio,
-canvas,
-video {
-    display: inline-block;
-
-}
-
-audio:not([controls]) {
-    display: none;
-}
-
-html {
-    font-size: 100%;
-    -webkit-text-size-adjust: 100%;
-    -ms-text-size-adjust: 100%;
-}
-
-html {
-      scroll-behavior: smooth;
-    }
-
-
-a:focus {
-    outline: thin dotted #333;
-    outline: 5px auto -webkit-focus-ring-color;
-    outline-offset: -2px;
-}
-
-a:hover,
-a:active {
-    outline: 0;
-}
-
-sub,
-sup {
-    position: relative;
-    font-size: 75%;
-    line-height: 0;
-    vertical-align: baseline;
-}
-
-sup {
-    top: -0.5em;
-}
-
-sub {
-    bottom: -0.25em;
-}
-
-img {
-    width: auto\9;
-    height: auto;
-    max-width: 100%;
-    vertical-align: middle;
-    border: 0;
-    -ms-interpolation-mode: bicubic;
-}
-
-
-
-textarea {
-    overflow: auto;
-    vertical-align: top;
-}
-
-.menu-item {
-  margin-left:1rem;
-    margin-bottom: .5em;
-    margin-top: .8em;
-    font-weight: bolder;
-}
-.menu-item-text {
-  margin-left:1rem;
-    margin-bottom: .5em;
-    margin-top: .8em;
-
-}
-
-.scrollToTopBtn {
-    bottom: 50px;
-    right: 50px;
-    display: block;
-    padding: 8px 4px;
-    cursor: pointer;
-    width: 40px;
-    height: 40px;
-    transform: translateY(100px);
-    opacity: 0;
-    transition: transform 0.5s, opacity 0.3s;
-    border: none;
-    background-color: #8cad1f;
-    color: white;
-    font-weight: bolder;
-}
-
-.showScrollBtn {
-    transform: translateY(0);
-    opacity: 1;
-    cursor: pointer;
-}
-
-.nav-top {
-    padding: 5px;
-    text-align: left;
-    background-color: #8cad1f;
-}
-
-.nav-top a:link,
-.nav-top a:hover,
-.nav-top a:visited {
-    color: white;
-}
-
-.nav-top-btn {
-    display: flex;
-    align-items: center;
-}
-
-.nav-top-body {
-    max-width: 780px;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.d-block {
-    display: block
-}
-
-.mx-auto {
-    margin-right: auto;
-    margin-left: auto;
-}
-
-.tableaucouleur {
-    background-color: white;
-    border-collapse: separate;
-    padding: 5px;
-    display: block;
-    width: 100%;
-    border-spacing: 0;
-}
-
-.tableaucouleur tr {
-   display: block;
-   width: 100%;
-}
-    
-.tableaucouleur td {
-    display: inline-block;
-    max-width: 30px;
-    width: 30px;
-    height: 30px;
-    margin: 2px;
-    padding: 0;
-    text-align: center;
-    vertical-align: top;
-    border-radius: 15px;
-    /*border:1px solid #fff;*/
-}
-
-.tableaucouleur td a img {
-    width: 30px; height: 30px; border-radius: 15px;
-}
-
-.tableaucouleur td a {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border-radius: 15px;
-    min-width: 30px;
-    min-height: 30px;
-}
-
-.tableaucouleur tbody {
-    display: block;
-}
-    
