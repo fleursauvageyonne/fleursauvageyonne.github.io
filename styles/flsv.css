@@ -47,7 +47,7 @@
     }
 
     @page {
-        margin: 0.5cm;
+        margin: 0.5cm 0 0 0.5cm;
     }
 
     p,
@@ -79,9 +79,8 @@
 }
 
 body {
-    margin: 0 auto;
-    font: 1.0rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;
-    font-size: clamp(1rem, 1.2rem, 1.3rem);    
+    margin : 0px 30px 20px 30px;
+    font: 1.3rem Helvetica, "Bitstream Vera Sans", Verdana, Geneva, Arial, sans-serif;    
     position: relative;
 }
 
@@ -132,7 +131,7 @@ a img {
 
 #bandeauflsv {
     width: 100%;
-    margin: 0 auto;
+    margin: auto;
     background-color: #ffffff;
     text-align: right;
 }
@@ -142,7 +141,7 @@ a img {
 }
 #bandeau_sflngr {
     width: 100%px;
-    margin: 0 auto;
+    margin: auto;
     background-color: #ffffff;
     text-align: center;
 
@@ -150,8 +149,8 @@ a img {
 
 #bandeau {
     border: 0;
-    padding: 6px 6px 6px 15px;
-    margin: 0 0 1px 0;
+    padding: 6px 6px 6px 6px;
+    margin: 0;
     height: 118px;
     border-bottom: solid 1px #dddddd;
 }
@@ -159,39 +158,13 @@ a img {
 #bandeau h2 {
     margin: 0 15px 0 0;
     clear: left;
-    font-size: 1.7em;
+
     height: 100%;
     background-size: contain !important;
 }
 
 #bandeau h2 img {
     margin-right: 10px;
-}
-
-#bandeaufleur {
-    border: 0;
-    padding: 16px 10px 16px 10px;
-    margin: 0 0 4px 0;
-    height: auto;
-    text-align: center;
-    line-height: 180%;
-    border-bottom: solid 1px #dddddd;
-}
-
-#bandeaufleurbdp {
-    border: 0;
-    padding: 16px 10px 16px 10px;
-    margin: 0 0 4px 0;
-    height: auto;
-    text-align: center;
-    line-height: 180%;
-    border-bottom: solid 1px #dddddd;
-}
-
-#bandeaufleur h2 {
-    margin: 0;
-    clear: left;
-    font-size: 1.6em;
 }
 
 #sitecpc {
@@ -326,7 +299,7 @@ ul ul {
 }
 
 #article h1 {
-    margin: 1.1em 0;
+    margin: 1.1em 1;
     clear: both;
     padding: 0;
     font-size: 1.8em;
@@ -986,10 +959,6 @@ li {
         font-size: 16px;
     }
     
-    #bandeau h2 {
-        font-size: clamp(1.2em, 4vw, 1.7em);
-    }
-    
     #article h1 {
         font-size: clamp(1.6em, 4vw, 1.8em);
     }
@@ -1047,9 +1016,6 @@ img {
 
 /* Body uses rem, which scales with the root html font-size */
 body {
-    font-size: 1.15rem;
-}
-
     #article h2 {
         color: #9c4246;
     }
