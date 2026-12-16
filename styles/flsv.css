@@ -213,7 +213,12 @@ body {
     position: relative;
 }
 
-
+.flsvy-font {
+    font-family: "Lucida Calligraphy", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 1.2em;
+    font-weight: 600;
+}
 
 #pagebasflr {
     text-align: center;
@@ -1164,13 +1169,6 @@ ul ul {
 }
 
 h4 {padding:  .5em }
-
-.flsvy-font {
-    font-family: "Lucida Calligraphy", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
-    font-style: italic;
-    font-size: 1.2em;
-    font-weight: 600;
-}
 
 /* Styles from flsv1.css */
 .button {
