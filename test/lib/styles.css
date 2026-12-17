@@ -1,0 +1,522 @@
+  @import url("bootstrap-overrides.css");
+
+  /* couleur menu*/
+  .bg-dark {
+      background-color: #e6d2c6 !important;
+      /*background-color: #bbaea7 !important;*/
+  }
+
+  .bg-nav {
+      background-color: #d4b19f !important;
+  }
+
+  .bg-footer {
+      background-color: #33251d;
+  }
+
+  /* Les cartes Bootstrap réimposent une couleur de texte sombre. */
+  .bg-footer .card {
+      color: #fff;
+  }
+
+  .jumbotron {
+      padding: 2rem 1rem;
+      margin-bottom: 2rem;
+      background-color: rgba(255, 255, 255, 0.45);
+      border-radius: 0.3rem;
+  }
+
+  /* theme */
+
+  .tableaucouleur {
+      /* border: 1px outset;*/
+      text-align: center;
+      /*background-color: #ffffff22;*/
+      border-collapse: separate;
+      border-spacing: 2px;
+      color: white;
+  }
+
+
+  .tableaucouleur td {
+      width: 23px;
+      height: 23px;
+      text-align: center;
+      font-size: 1px;
+      padding: 0;
+      border-radius: 10px;
+      position: relative;
+      /* border: 1px solid #fff; */
+  }
+
+  .tableaucouleur td.multi img {
+      border-radius: 9px;
+      width: 22px;
+      height: 22px;
+
+  }
+
+
+  .tableaucouleur td a {
+      width: 20px !important;
+
+      display: block;
+      border-radius: 10px;
+      height: 100%;
+  }
+
+  .tableaucouleur-large {
+      border-spacing: 5px;
+  }
+
+  .tableaucouleur-large td.multi img {
+      border-radius: 9px;
+      width: 60px;
+      height: 60px;
+
+  }
+
+  .tableaucouleur-large td {
+      width: 60px;
+      height: 60px;
+  }
+
+  .tableaucouleur-large td a {
+      width: 100% !important;
+      min-width: 60px;
+  }
+
+  /**/
+  .cursor-pointer {
+      cursor: pointer;
+  }
+
+  .dropdown-caret-none::after {
+      display: none;
+  }
+
+  .breadcrumb-item+.breadcrumb-item {
+      padding-left: .2rem;
+  }
+
+  .breadcrumb {
+      background-color: #ffffff00 !important;
+      font-size: .8em;
+      padding-right: .2rem;
+  }
+
+  .breadcrumb-item+.breadcrumb-item::before {
+      content: ">";
+  }
+
+  @media (min-width: 768px) {
+      .flex-md-equal>* {
+          -ms-flex: 1;
+          -webkit-box-flex: 1;
+          flex: 1;
+      }
+  }
+
+  .text-align-left {
+      text-align: left;
+  }
+    .text-align-center {
+      text-align: center;
+  }
+
+  /* pour image en background*/
+  .bg-holder {
+      position: absolute;
+      width: 100%;
+      min-height: 100%;
+      top: 0;
+      left: 0;
+      background-size: cover;
+      background-position: center;
+      overflow: hidden;
+      will-change: transform, opacity, filter;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+      background-repeat: no-repeat;
+  }
+
+  /* Bouton principal (couleur marque) — a:link sinon écrase en #7d4500 sur fond #7d4500 */
+  .btn-brand,
+  a.btn-brand,
+  a.btn-brand:link,
+  a.btn-brand:visited {
+      background-color: #7d4500;
+      border-color: #7d4500;
+      color: #fff;
+  }
+
+  .btn-brand:hover,
+  .btn-brand:focus,
+  a.btn-brand:hover,
+  a.btn-brand:focus,
+  a.btn-brand:active {
+      background-color: #5e3400;
+      border-color: #5e3400;
+      color: #fff;
+  }
+
+  /* Icônes et éléments du menu commun */
+  .icone-burger {
+      width: 1.3em;
+  }
+
+  .icone-loupe {
+      width: 1em;
+      margin-top: -0.2em;
+  }
+
+  .menu-deroulant {
+      z-index: 2000;
+  }
+
+  .menu-recherche {
+      min-width: 10rem;
+  }
+
+  .swatch-cell {
+      border: 1px solid #eee;
+      background-color: #fff;
+  }
+
+  .carousel-hero-item {
+      min-height: 60vh;
+  }
+
+  .carousel-caption-veil {
+      background-color: rgba(0, 0, 0, 0.4);
+  }
+
+  .carousel-caption-offset {
+      top: 2rem;
+      right: 2rem;
+  }
+
+  .figure-aside {
+      width: 40%;
+  }
+
+  /* Couleurs de page : texte sur fond blanc */
+  body {
+      background-color: #ffffff;
+  }
+
+  /* Titres de section : bande pleine largeur, sobre */
+  article > h2,
+  #lexique > h2,
+  #index-liste h2 {
+      width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 0.85rem;
+      padding: 0.4rem 0.85rem;
+      background-color: var(--flsv-surface, #e6d2c6);
+      color: var(--flsv-ink, #33251d);
+      font-weight: 600;
+      line-height: 1.35;
+      border: 0;
+      border-radius: 0;
+  }
+
+  article > h2:first-child,
+  #lexique > h2:first-child,
+  #index-liste h2:first-child {
+      margin-top: 0;
+  }
+
+  #lexique > h2:not(:first-child),
+  #index-liste h2:not(:first-child) {
+      margin-top: 1.5rem;
+  }
+
+  a:link,
+  a:visited {
+      color: #7d4500;
+  }
+
+  a:active {
+      color: #4a9bf3;
+  }
+
+  .text-white a,
+  .text-white a:link,
+  .text-white a:visited {
+      color: #f5c080;
+  }
+
+  /* Ancre de section (repère pour le sous-menu, sans position absolute) */
+  .fiche-ancre {
+      display: block;
+      height: 1px;
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      pointer-events: none;
+  }
+
+  /* Carte repères d'une fiche (tons pêche du site) */
+  .card-fiche {
+      --bs-card-bg: #e6d2c6;
+      --bs-card-border-color: #d4b19f;
+      --bs-card-cap-bg: #d4b19f;
+      --bs-card-cap-color: #33251d;
+      --bs-border-color: #d4b19f;
+      --bs-list-group-bg: transparent;
+      --bs-list-group-border-color: rgba(51, 37, 29, 0.12);
+      --bs-list-group-color: inherit;
+      background-color: #e6d2c6;
+      border-color: #d4b19f;
+      color: #33251d;
+  }
+
+  .card-fiche .card-header {
+      background-color: #d4b19f;
+      border-bottom-color: #c9a08c;
+      color: #33251d;
+  }
+
+  .card-fiche .list-group-item {
+      background-color: transparent;
+      border-color: rgba(51, 37, 29, 0.12);
+  }
+
+  /* Sous-navigation d'une fiche : reste visible au défilement */
+  .fiche-nav {
+      background-color: #ffffff;
+      z-index: 1020;
+  }
+
+  /* Défilement horizontal (tablette / étroit) : sans barre visible */
+  .fiche-nav-scroll {
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+  }
+
+  .fiche-nav-scroll::-webkit-scrollbar {
+      width: 0;
+      height: 0;
+      display: none;
+      background: transparent;
+  }
+
+  @media (min-width: 768px) {
+      .fiche-nav-scroll {
+          scroll-snap-type: x proximity;
+      }
+
+      .fiche-nav-scroll .nav-item {
+          scroll-snap-align: start;
+      }
+
+      .fiche-nav-scroll:not(.is-at-start.is-at-end) {
+          mask-image: linear-gradient(
+              90deg,
+              transparent 0,
+              #000 1rem,
+              #000 calc(100% - 1rem),
+              transparent
+          );
+      }
+
+      .fiche-nav-scroll.is-at-start:not(.is-at-end) {
+          mask-image: linear-gradient(
+              90deg,
+              #000 0,
+              #000 calc(100% - 1rem),
+              transparent
+          );
+      }
+
+      .fiche-nav-scroll.is-at-end:not(.is-at-start) {
+          mask-image: linear-gradient(
+              90deg,
+              transparent 0,
+              #000 1rem,
+              #000 100%
+          );
+      }
+  }
+
+  .fiche-nav .nav-link {
+      white-space: nowrap;
+      color: #7d4500;
+      border-bottom-color: transparent;
+  }
+
+  .fiche-nav .nav-link:hover,
+  .fiche-nav .nav-link:focus,
+  .fiche-nav .nav-link:focus-visible {
+      color: #5e3400;
+      border-bottom-color: transparent;
+      box-shadow: none;
+  }
+
+  .fiche-nav .nav-link.active,
+  .fiche-nav .nav-link.active:hover,
+  .fiche-nav .nav-link.active:focus {
+      color: #33251d;
+      font-weight: 600;
+      border-bottom-color: #33251d;
+  }
+
+  /* Ancres des rubriques (pas l'ancre vide #yonne) */
+  .fiche-nav ~ .container [id]:not(.fiche-ancre) {
+      scroll-margin-top: 5.5rem;
+  }
+
+  @media (min-width: 768px) {
+      .fiche-nav ~ .container [id]:not(.fiche-ancre) {
+          scroll-margin-top: 3.5rem;
+      }
+  }
+
+  /* Carte repères : sticky uniquement en grand écran */
+  @media (max-width: 991.98px) {
+      .fiche-nav ~ .container .card-fiche.sticky-lg-top {
+          position: static;
+          top: auto;
+      }
+  }
+
+  @media (min-width: 992px) {
+      .fiche-nav ~ .container .sticky-lg-top {
+          top: 4rem;
+      }
+  }
+
+  /* retour haut de page*/
+  .back-top {
+      position: fixed;
+      bottom: 2em;
+      right: 2em;
+      text-decoration: none;
+      color: white;
+      background-color: rgba(0, 0, 0, 0.3);
+      font-size: 12px;
+      padding: 1em;
+      display: none;
+  }
+
+  @media (min-width: 992px) {
+      .columns-lg-4 {
+          column-count: 4;
+      }
+  }
+
+  @media (max-width: 1199.98px) and (min-width: 992px) {
+
+
+      .card-columns {
+          column-count: 4;
+      }
+  }
+
+  /* Classes retirées de Bootstrap 5, conservées pour le menu de 2020 */
+  .navbar-text {
+      display: inline-block;
+      padding-top: 0.5rem;
+      padding-bottom: 0.5rem;
+  }
+
+  .form-inline {
+      display: flex;
+      flex-flow: row wrap;
+      align-items: center;
+  }
+
+  @media (min-width: 576px) and (max-width: 991.98px) {
+      .card-columns {
+          column-count: 3;
+          column-gap: 1.25rem;
+      }
+  }
+
+  .card-columns > .card {
+      display: inline-block;
+      width: 100%;
+      margin-bottom: 0.75rem;
+      break-inside: avoid;
+  }
+
+  /* Index listes : suivi de section (sidebar / pills) */
+  .index-nav .nav-link {
+      color: var(--flsv-link, #7d4500);
+  }
+
+  .index-nav .nav-link:hover,
+  .index-nav .nav-link:focus {
+      color: var(--flsv-link-hover, #5e3400);
+  }
+
+  .index-nav .nav-link.active,
+  .index-nav .nav-link.active:hover,
+  .index-nav .nav-link.active:focus {
+      color: var(--flsv-ink, #33251d);
+      font-weight: 600;
+      background-color: var(--flsv-surface, #e6d2c6);
+  }
+
+  #index-liste h2[id] {
+      scroll-margin-top: 4.5rem;
+  }
+
+  @media (min-width: 576px) {
+      #index-liste h2[id] {
+          scroll-margin-top: 1.25rem;
+      }
+  }
+
+  /* Lexiques : terme + définition empilés sur petit écran */
+  @media (max-width: 767.98px) {
+      #lexique .table-responsive {
+          overflow-x: visible;
+      }
+
+      #lexique table.table {
+          margin-bottom: 0;
+      }
+
+      #lexique table.table > :not(caption) > * > * {
+          padding-left: 0;
+          padding-right: 0;
+      }
+
+      #lexique table.table tbody,
+      #lexique table.table tr,
+      #lexique table.table th,
+      #lexique table.table td {
+          display: block;
+          width: 100%;
+          max-width: 100%;
+          white-space: normal;
+      }
+
+      #lexique table.table tr {
+          padding: 0.75rem 0;
+          border-bottom: var(--bs-border-width) solid var(--bs-table-border-color, #dee2e6);
+      }
+
+      #lexique table.table th,
+      #lexique table.table td.tdlxlat {
+          border: 0;
+          padding-top: 0;
+          padding-bottom: 0.2rem;
+          font-weight: 600;
+      }
+
+      #lexique table.table td {
+          border: 0;
+          padding-top: 0.15rem;
+          padding-bottom: 0;
+      }
+
+      #lexique .text-nowrap {
+          white-space: normal !important;
+      }
+  }

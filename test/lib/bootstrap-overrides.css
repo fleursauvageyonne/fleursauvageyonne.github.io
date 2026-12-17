@@ -1,0 +1,77 @@
+/**
+ * Surcharges Bootstrap 5.3 — thème léger FLSVY
+ * À charger après bootstrap.min.css (via styles.css).
+ * Pas de rebuild Sass : uniquement des variables CSS.
+ */
+
+:root {
+  /* Marque */
+  --flsv-page: #ffffff;
+  --flsv-surface: #e6d2c6;
+  --flsv-nav: #d4b19f;
+  --flsv-ink: #33251d;
+  --flsv-link: #7d4500;
+  --flsv-link-hover: #5e3400;
+  --flsv-warning: #b8793d;
+  --flsv-warning-soft: #f0e2d0;
+  --flsv-warning-border: #dfc2a0;
+
+  /* Fond et texte de page : lecture sur blanc */
+  --bs-body-bg: var(--flsv-page);
+  --bs-body-color: var(--flsv-ink);
+  --bs-secondary-color: rgba(51, 37, 29, 0.7);
+  --bs-tertiary-bg: var(--flsv-surface);
+  --bs-border-color: var(--flsv-nav);
+
+  /* Liens */
+  --bs-link-color: var(--flsv-link);
+  --bs-link-color-rgb: 125, 69, 0;
+  --bs-link-hover-color: var(--flsv-link-hover);
+  --bs-link-hover-color-rgb: 94, 52, 0;
+
+  /* Primary ≈ brun lien du site */
+  --bs-primary: var(--flsv-link);
+  --bs-primary-rgb: 125, 69, 0;
+  --bs-primary-text-emphasis: #4a2800;
+  --bs-primary-bg-subtle: #efe0d4;
+  --bs-primary-border-subtle: #d4b19f;
+
+  /* Warning : ocre pêche, plus le jaune Bootstrap */
+  --bs-warning: var(--flsv-warning);
+  --bs-warning-rgb: 184, 121, 61;
+  --bs-warning-text-emphasis: #4a2e14;
+  --bs-warning-bg-subtle: var(--flsv-warning-soft);
+  --bs-warning-border-subtle: var(--flsv-warning-border);
+}
+
+/* Filet de sécurité si une alerte n’hérite pas des variables */
+.alert-warning {
+  --bs-alert-color: var(--bs-warning-text-emphasis);
+  --bs-alert-bg: var(--bs-warning-bg-subtle);
+  --bs-alert-border-color: var(--bs-warning-border-subtle);
+  --bs-alert-link-color: var(--flsv-link);
+}
+
+.alert-warning a {
+  color: var(--flsv-link);
+}
+
+.alert-warning a:hover {
+  color: var(--flsv-link-hover);
+}
+
+/* Citations : Bootstrap met margin-top:-1rem sur .blockquote-footer → chevauchement */
+.blockquote > p:last-of-type {
+  margin-bottom: 0.75rem;
+}
+
+.blockquote-footer {
+  margin-top: 0;
+  line-height: 1.4;
+  color: var(--flsv-warning);
+}
+
+/* Pas de tiret cadratin (—) : peu usité en français, ajouté par Bootstrap */
+.blockquote-footer::before {
+  content: none;
+}
